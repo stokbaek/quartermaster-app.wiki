@@ -13,6 +13,7 @@
 - [Indexers and downloads](Indexers-and-downloads)
 - [Requests and users](Requests-and-users)
 - [The phone app](The-phone-app)
+- [The desktop apps](The-desktop-apps)
 
 **Help**
 - [Settings at a glance](Settings-at-a-glance)

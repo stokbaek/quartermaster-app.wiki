@@ -12,6 +12,7 @@ Your admin gives you the address of the server.
 - **With Plex:** when the admin turned on the Plex sign-in, click **Sign in with Plex**
   and use your Plex account. You do not need another password.
 - **On an Android phone:** install [the app](The-phone-app) and type the same address.
+- **On Windows or Linux:** install [the desktop app](The-desktop-apps), or use the browser.
 
 ## Find something
 
