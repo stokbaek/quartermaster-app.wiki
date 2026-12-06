@@ -21,7 +21,7 @@ container, so after the install you open Quartermaster in a browser.
 2. Install the chart of the version that you want (see the [releases](https://github.com/stokbaek/quartermaster-app/releases/latest)):
 
    ```sh
-   helm install quartermaster oci://ghcr.io/stokbaek/charts/quartermaster \
+   helm install quartermaster oci://ghcr.io/stokbaek/quartermaster-app/charts/quartermaster \
      --version 1.0.0 -n media \
      --set database.existingSecret=quartermaster-db
    ```
