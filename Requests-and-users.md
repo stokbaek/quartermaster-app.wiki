@@ -1,3 +1,6 @@
+This page is for the admin: how to set up users, roles and requests. If you only
+request movies and series, read [Requesting movies and series](Requesting-movies-and-series).
+
 ## Users and roles
 
 **Settings → Users.**
@@ -35,11 +38,8 @@ or declines it in **Requests**. The requester gets a notification on the phone.
 
 ![Requests](images/requests.png)
 
-A requester sees only Discover and their own requests, also in the phone app:
-
-| Discover | A title | My requests |
-|---|---|---|
-| ![Discover on the phone](images/phone-requester-discover.png) | ![A title on the phone](images/phone-requester-title.png) | ![Requests on the phone](images/phone-requester-requests.png) |
+A requester sees only Discover and their own requests: see
+[Requesting movies and series](Requesting-movies-and-series).
 
 ## The Plex watchlist
 

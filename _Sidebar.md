@@ -1,5 +1,8 @@
 **[Home](Home)**
 
+**For requesters**
+- [Requesting movies and series](Requesting-movies-and-series)
+
 **Set up**
 - [Install the server](Install-the-server)
 - [First steps](First-steps)
