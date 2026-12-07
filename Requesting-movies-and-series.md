@@ -17,8 +17,7 @@ Your admin gives you the address of the server.
 
 ## Find something
 
-**Discover** shows what was added recently, and what is trending, popular, upcoming and
-top rated. The rows of chips open all movies or series of a genre, a network or a
+**Discover** shows what is trending, popular, upcoming and top rated. The rows of chips open all movies or series of a genre, a network or a
 studio. Use the search at the top to find a title by its name.
 
 A badge on the poster tells what the server has already:
