@@ -38,8 +38,9 @@ Without a keyring, you sign in again each time.
 
 ## Sign in
 
-Type the address of your Quartermaster server, then your user and password, or sign in
-with Plex.
+Type the address of your Quartermaster server and tap **Next**. Then sign in with your
+user and password, or with **Sign in with Plex**. The Plex button shows when the admin
+turned on the Plex sign-in (**Settings → Requests**).
 
 ## A new version
 

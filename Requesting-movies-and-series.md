@@ -11,7 +11,8 @@ Your admin gives you the address of the server.
 - **In a browser:** open the address, and type your user and password.
 - **With Plex:** when the admin turned on the Plex sign-in, click **Sign in with Plex**
   and use your Plex account. You do not need another password.
-- **On an Android phone:** install [the app](The-phone-app) and type the same address.
+- **On an Android phone:** install [the app](The-phone-app), type the same address and
+  tap **Next**.
 - **On Windows or Linux:** install [the desktop app](The-desktop-apps), or use the browser.
 
 ## Find something
@@ -93,7 +94,7 @@ you want to know, for example when your request is approved or available. The
 
 ![The account menu](images/req-account.png)
 
-On the phone, a requester has two tabs: Discover and My requests.
+On the phone, the menu button at the top left opens Discover and My requests.
 
 | Discover | A title | My requests |
 |---|---|---|
