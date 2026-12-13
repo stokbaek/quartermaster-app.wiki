@@ -27,6 +27,12 @@ anyway**.
 
 3. Start `~/.local/share/quartermaster-<version>/quartermaster`.
 
+When the app starts, it adds itself to the app menu of your desktop (the file
+`~/.local/share/applications/org.stokbaek.quartermaster.desktop`). This also gives the
+window its icon on Wayland desktops such as KDE Plasma and GNOME. After that, start it
+from the app menu. If you move the folder, start the app once from the new folder and
+the menu entry follows.
+
 The app needs GTK 3 and libsecret. Most desktops have them. On Debian or Ubuntu:
 
 ```sh
@@ -44,7 +50,8 @@ turned on the Plex sign-in (**Settings → Requests**).
 
 ## A new version
 
-Download the new version and replace the old folder. Your sign-in stays.
+Download the new version and replace the old folder. Your sign-in stays. On Linux, start
+the new version once so that the menu entry points at it.
 **Settings → Feedback** shows the version of your app.
 
 ## Notifications
